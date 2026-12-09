@@ -1291,5 +1291,15 @@
       "俄罗斯钓鱼"
     ],
     "category": "entertainment"
+  },
+  "headline": {
+    "author": "egg",
+    "desc": "60秒国内新闻",
+    "tags": [
+      "工具"
+    ],
+    "social_link": "https://github.com/bbpn-cn/headline",
+    "repo": "https://github.com/bbpn-cn/headline",
+    "category": "utilities"
   }
 }
