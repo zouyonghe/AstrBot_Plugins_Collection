@@ -3430,17 +3430,6 @@
     "repo": "https://github.com/674537331/astrbot_plugin_fflogs",
     "category": "entertainment"
   },
-  "astrbot_plugin_CNKD_NEWS": {
-    "display_name": "UapiPro每日新闻",
-    "desc": "来源于稳定接口的每日新闻推送插件 使用权威来源整合 无需额外配置 下载即用 支持白名单控制 支持定时发送 支持时区配置",
-    "author": "CNKD-Yichex",
-    "repo": "https://github.com/YiChex/astrbot_plugin_CNKD_NEWS",
-    "tags": [
-      "新闻"
-    ],
-    "social_link": "https://qm.qq.com/q/hYngbMr1te",
-    "category": "entertainment"
-  },
   "astrbot_plugin_code_analyzer": {
     "display_name": "代码分析器",
     "desc": "一个用于分析代码（包括时间空间复杂度），适配内置LLM模型，支持人格提示词的插件",
@@ -3606,13 +3595,6 @@
     "author": "2529huang",
     "repo": "https://github.com/2529huang/astrbot_plugin_fund_analyzer",
     "category": "productivity"
-  },
-  "astrbot_plugin_CNKD_Admin": {
-    "display_name": "UapiPro言论管控",
-    "desc": "调用免费的敏感词审核接口监测群聊发言 管理员权限可阶梯式禁言 下载即用 支持白名单控制 支持配置管理员私信提示 6W+正则匹配词库 支持自定义敏感词（优先级高于API监测）",
-    "author": "CNKD-Yichex",
-    "repo": "https://github.com/YiChex/astrbot_plugin_CNKD_Admin",
-    "category": "utilities"
   },
   "astrbot_plugin_simple_memory": {
     "display_name": "基于 LLM 的简单记忆",
